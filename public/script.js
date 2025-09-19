@@ -175,7 +175,7 @@ function init() {
   }
 
 
-  //by default, pranaygupta ki info show krre h UI pr
+  //by default, prince pal ki info show krre h UI pr
   getUserData(url + "princepal09");
 }
 
